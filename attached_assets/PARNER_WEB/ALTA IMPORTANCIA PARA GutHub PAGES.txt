@@ -1,0 +1,11 @@
+Elimina cualquier archivo, carpeta, dependencia o residuo que no sea estrictamente necesario para que la página funcione correctamente en GitHub Pages.
+
+No debe quedar ningún rastro de archivos temporales, configuraciones irrelevantes, dependencias de desarrollo, sistemas de compilación, pruebas, logs, ni elementos que no intervengan directamente en la ejecución de la página estática.
+
+El proyecto debe quedar completamente limpio, optimizado y listo para producción.
+Debe poder hacerse push desde Replit usando Git sin generar conflictos, advertencias ni errores.
+No debe requerir instalación de paquetes, compilación, backend ni configuraciones adicionales.
+
+La página debe encender correctamente en GitHub Pages sin ajustes manuales posteriores.
+
+Si existe cualquier elemento que no sea absolutamente necesario para que la página estática funcione, debe eliminarse.

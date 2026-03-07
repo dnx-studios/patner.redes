@@ -1,0 +1,99 @@
+Desarrolla una página web estática, profesional y visualmente elegante destinada a publicarse en GitHub Pages. Debe estar optimizada para funcionar sin errores en ese entorno, utilizando únicamente tecnologías compatibles con hosting estático (HTML5, CSS3 y, si aporta valor real, JavaScript nativo sin dependencias externas).
+
+La página tendrá como objetivo principal presentar las redes sociales oficiales del usuario junto con sus colaboraciones y cargos dentro de distintas comunidades.
+
+Redes sociales a incluir:
+
+Discord
+https://discord.gg/parner
+
+TikTok
+https://www.tiktok.com/@parner4228?_r=1&_t=ZS-93sW9kZvj1u
+
+YouTube
+https://www.youtube.com/@Parner4228
+
+Instagram
+https://www.instagram.com/ulatsicaco_123?igsh=MWlsMmRjbTBwbmhxcg%3D%3D&utm_source=qr
+
+Kick
+https://kick.com/parner4228
+
+Twitch
+https://www.twitch.tv/parner4228
+
+Cada red social debe mostrarse como un bloque o tarjeta elegante que incluya:
+
+El logo oficial de la plataforma
+
+El nombre de la red
+
+Un botón con el color original de la aplicación
+
+Bordes definidos y estilizados en los botones
+
+Recuadros (tarjetas) con bordes bien trabajados y coherentes con la identidad visual
+
+Colores fieles a cada plataforma tanto en botones como en detalles del bloque
+
+Un diseño visual cómodo, limpio y bien equilibrado
+
+Los botones no deben verse planos ni improvisados. Deben tener bordes claros, proporciones correctas, buen espaciado interno y coherencia con el diseño general.
+
+Se proporcionará el logo oficial de Kick y el logo oficial de TikTok, por lo que deben integrarse correctamente dentro del diseño. Los demás logos deben respetar igualmente sus colores originales.
+
+Además, se proporcionarán dos imágenes adicionales:
+
+Un logo principal del proyecto
+
+Un banner con degradado de fondo
+
+Ambos deben integrarse de forma profesional en la sección principal (hero), garantizando una composición visual moderna, elegante y equilibrada.
+
+Sección adicional obligatoria: Colaboraciones y Cargos
+
+Debe incluir los siguientes roles con sus respectivos enlaces:
+
+Fundador en Parner Studios
+https://discord.gg/parner
+
+Owner EMEZZ STUDIOS
+https://discord.gg/jUvV6Ra7
+
+Admin en Dark Studios
+https://discord.gg/sfuZrPYb
+
+Afiliado a DNX team Support
+https://discord.gg/4j5hQ4Eh
+
+Cada elemento debe incluir un botón estilizado con el logo de Discord y su color oficial, manteniendo bordes definidos y coherencia estética con el resto del sitio.
+
+Elemento adicional obligatorio:
+
+Debe incorporarse una marca de agua fija en una esquina de la pantalla con el texto:
+
+“DNX TEAMS”
+
+La marca de agua debe estar siempre visible, posicionada de forma discreta pero clara, sin afectar la experiencia del usuario ni romper la estética profesional del sitio.
+
+El diseño general debe ser:
+
+Moderno
+
+Minimalista
+
+Elegante
+
+Cómodo visualmente
+
+Con bordes bien definidos en botones y tarjetas
+
+Colores bien aplicados en botones y recuadros
+
+Responsive
+
+Profesional desde el primer vistazo
+
+No debe parecer improvisado, plano ni desordenado.
+Debe transmitir estructura sólida, identidad visual clara y atención real a los detalles.
+

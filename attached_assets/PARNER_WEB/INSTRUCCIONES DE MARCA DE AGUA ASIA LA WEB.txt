@@ -1,0 +1,90 @@
+Perfecto. Aquí tienes el texto completo y bien presentado para esa sección oculta de DNX TEAMS, con un tono elegante, formal y profesional, sin relleno innecesario y listo para integrarse tal como lo pediste.
+
+
+---
+
+Sección Oculta: DNX TEAMS
+
+Esta sección debe activarse exclusivamente cuando el usuario haga clic en la marca de agua “DNX TEAMS”.
+No debe ser visible desde el menú principal ni desde la navegación normal.
+
+Al acceder, la transición debe ser suave y elegante, con una animación de entrada limpia.
+El diseño debe mantener una presentación formal, con buen espaciado, tipografía clara y una jerarquía visual correcta.
+
+En la parte superior de la sección debe mostrarse el logo de DNX TEAMS (imagen que será proporcionada), centrado y con buena presencia visual.
+
+
+---
+
+¿Qué es DNX TEAMS?
+
+DNX TEAMS es un servidor dedicado a la creación, desarrollo y soporte de bots de Discord, así como al desarrollo de páginas web.
+Además, ofrecemos servicios gratuitos de ayuda para bots de Discord, enfocados en resolver dudas, errores comunes y configuraciones básicas de manera clara y directa.
+
+Nuestro objetivo es brindar apoyo real y funcional, sin promesas exageradas ni soluciones falsas.
+
+
+---
+
+🔧 ¿Qué hacemos en DNX TEAMS?
+
+Soporte gratuito para bots de Discord
+
+Desarrollo de bots personalizados
+
+Creación y apoyo en páginas web
+
+Sistema de tickets para soporte y comisiones
+
+Acompañamiento básico para aprender programación
+
+
+
+---
+
+💻 Lenguajes que utilizamos
+
+Python
+
+Java
+
+Node.js
+
+HTML, CSS y JavaScript
+
+
+
+---
+
+Servidor de Discord
+
+Servidor oficial de soporte y comunidad:
+
+https://discord.gg/4j7W2QarN2
+
+Este servidor está diseñado para mantener un entorno ordenado, enfocado en ayudar, aprender y apoyar proyectos reales y funcionales.
+
+
+---
+
+Créditos
+
+Esta página web fue creada por el equipo de DNX TEAMS.
+
+
+---
+
+Navegación
+
+En una esquina visible (preferentemente superior o inferior), agrega una flecha de retorno con un diseño limpio y minimalista.
+
+Al hacer clic en la flecha, el usuario debe regresar al menú principal.
+
+La transición de salida debe ser fluida, manteniendo la coherencia visual del sitio.
+
+
+
+---
+
+Esta sección debe sentirse como un contenido oculto premium, serio y bien construido.
+Si parece improvisada o mal presentada, no cumple su función.
