@@ -134,7 +134,7 @@ body {
 
 .banner-container {
     width: 100%;
-    height: 250px;
+    height: 300px;
     background: #000000;
     position: relative;
     display: flex;
@@ -149,20 +149,17 @@ body {
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 80px;
+    height: 100px;
     background: linear-gradient(to bottom, rgba(15, 17, 21, 0), rgba(15, 17, 21, 1));
     pointer-events: none;
 }
 
 .banner-img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
     opacity: 1;
     position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
 .banner-img::before {
@@ -717,7 +714,25 @@ body {
 }
 
 /* Responsive */
+@media (max-width: 768px) {
+    .banner-container {
+        height: 220px;
+    }
+
+    .banner-container::after {
+        height: 60px;
+    }
+}
+
 @media (max-width: 600px) {
+    .banner-container {
+        height: 180px;
+    }
+
+    .banner-container::after {
+        height: 50px;
+    }
+
     .grid-container {
         grid-template-columns: 1fr;
     }
@@ -732,5 +747,15 @@ body {
     
     .dnx-content {
         padding-top: 30px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .banner-container {
+        height: 350px;
+    }
+
+    .banner-container::after {
+        height: 120px;
     }
 }
