@@ -43,6 +43,9 @@ body {
         opacity: 1;
         transform: translate(0, 0) scale(1);
     }
+    50% {
+        opacity: 1;
+    }
     100% {
         opacity: 0;
         transform: translate(var(--tx), var(--ty)) scale(0.5);
@@ -53,12 +56,12 @@ body {
 .watermark::after {
     content: '';
     position: absolute;
-    width: 3px;
-    height: 3px;
-    background: rgba(88, 101, 242, 0.8);
+    width: 4px;
+    height: 4px;
+    background: rgba(88, 101, 242, 0.9);
     border-radius: 50%;
     pointer-events: none;
-    animation: sparkles 1.5s ease-out infinite;
+    animation: sparkles 2s ease-out 0s, sparkles 2s ease-out 1s infinite;
 }
 
 .watermark {
@@ -77,26 +80,23 @@ body {
     border: 2.5px solid rgba(88, 101, 242, 0.8);
     border-radius: 10px;
     background: linear-gradient(135deg, rgba(88, 101, 242, 0.15), rgba(88, 101, 242, 0.05));
-    animation: shimmer 2.5s ease-in-out infinite;
     backdrop-filter: blur(5px);
     position: relative;
     overflow: visible;
 }
 
 .watermark::before {
-    --tx: 15px;
-    --ty: -15px;
-    top: -8px;
-    left: 20px;
-    animation-delay: 0s;
+    --tx: 20px;
+    --ty: -20px;
+    top: -10px;
+    left: 30%;
 }
 
 .watermark::after {
-    --tx: -15px;
-    --ty: 15px;
-    top: 50%;
-    right: -8px;
-    animation-delay: 0.5s;
+    --tx: -20px;
+    --ty: 20px;
+    bottom: -10px;
+    right: 30%;
 }
 
 .watermark:hover {
@@ -136,7 +136,10 @@ body {
 .banner-container {
     width: 100%;
     height: 200px;
-    background: linear-gradient(135deg, #2c3e50, #000000);
+    background: linear-gradient(to bottom, 
+        linear-gradient(135deg, #2c3e50, #1a1a1a) 0%,
+        rgba(100, 100, 100, 0.6) 70%,
+        #4a4a4a 100%);
     position: relative;
 }
 
@@ -144,8 +147,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    opacity: 0.8;
-    background: linear-gradient(135deg, rgba(37, 244, 238, 0.3), rgba(254, 44, 85, 0.2), rgba(88, 101, 242, 0.3));
+    opacity: 0.9;
     position: relative;
 }
 
@@ -156,7 +158,11 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, rgba(37, 244, 238, 0.2), transparent 50%, rgba(88, 101, 242, 0.15));
+    background: linear-gradient(to bottom,
+        rgba(37, 244, 238, 0.15) 0%,
+        rgba(254, 44, 85, 0.1) 30%,
+        rgba(100, 100, 100, 0.4) 70%,
+        rgba(74, 74, 74, 0.7) 100%);
     pointer-events: none;
 }
 
