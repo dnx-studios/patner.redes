@@ -134,7 +134,8 @@ body {
 
 .banner-container {
     width: 100%;
-    height: 300px;
+    height: auto;
+    max-height: 400px;
     background: #000000;
     position: relative;
     display: flex;
@@ -155,11 +156,12 @@ body {
 }
 
 .banner-img {
-    width: 120%;
-    height: 120%;
-    object-fit: cover;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
     opacity: 1;
     position: relative;
+    display: block;
 }
 
 .banner-img::before {
@@ -714,23 +716,9 @@ body {
 }
 
 /* Responsive */
-@media (max-width: 768px) {
-    .banner-container {
-        height: 220px;
-    }
-
+@media (max-width: 600px) {
     .banner-container::after {
         height: 60px;
-    }
-}
-
-@media (max-width: 600px) {
-    .banner-container {
-        height: 180px;
-    }
-
-    .banner-container::after {
-        height: 50px;
     }
 
     .grid-container {
@@ -747,15 +735,5 @@ body {
     
     .dnx-content {
         padding-top: 30px;
-    }
-}
-
-@media (min-width: 1024px) {
-    .banner-container {
-        height: 350px;
-    }
-
-    .banner-container::after {
-        height: 120px;
     }
 }
