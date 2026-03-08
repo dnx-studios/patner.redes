@@ -25,17 +25,16 @@ body {
 /* Watermark */
 @keyframes shimmer {
     0%, 100% {
-        opacity: 0.3;
-        text-shadow: 
-            0 0 10px rgba(88, 101, 242, 0.5),
-            0 0 20px rgba(88, 101, 242, 0.3);
+        box-shadow: 
+            0 0 20px rgba(88, 101, 242, 0.4),
+            0 0 40px rgba(88, 101, 242, 0.2),
+            inset 0 0 20px rgba(88, 101, 242, 0.1);
     }
     50% {
-        opacity: 0.6;
-        text-shadow: 
-            0 0 15px rgba(88, 101, 242, 0.8),
-            0 0 30px rgba(88, 101, 242, 0.5),
-            0 0 40px rgba(88, 101, 242, 0.3);
+        box-shadow: 
+            0 0 30px rgba(88, 101, 242, 0.8),
+            0 0 60px rgba(88, 101, 242, 0.4),
+            inset 0 0 30px rgba(88, 101, 242, 0.2);
     }
 }
 
@@ -43,28 +42,31 @@ body {
     position: fixed;
     bottom: 20px;
     right: 20px;
-    font-size: 14px;
-    font-weight: 600;
-    color: rgba(255, 255, 255, 0.3);
-    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 700;
+    color: rgba(88, 101, 242, 0.9);
+    letter-spacing: 3px;
     z-index: 100;
     cursor: pointer;
     user-select: none;
-    transition: color var(--transition);
-    padding: 12px 20px;
-    border: 2px solid rgba(88, 101, 242, 0.5);
-    border-radius: 8px;
-    background: rgba(88, 101, 242, 0.05);
-    animation: shimmer 3s ease-in-out infinite;
+    transition: all 0.4s ease;
+    padding: 14px 24px;
+    border: 2.5px solid rgba(88, 101, 242, 0.8);
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(88, 101, 242, 0.15), rgba(88, 101, 242, 0.05));
+    animation: shimmer 2.5s ease-in-out infinite;
+    backdrop-filter: blur(5px);
 }
 
 .watermark:hover {
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(255, 255, 255, 1);
     border-color: rgba(88, 101, 242, 1);
-    background: rgba(88, 101, 242, 0.15);
-    text-shadow: 
-        0 0 15px rgba(88, 101, 242, 0.8),
-        0 0 30px rgba(88, 101, 242, 0.5);
+    background: linear-gradient(135deg, rgba(88, 101, 242, 0.3), rgba(88, 101, 242, 0.15));
+    box-shadow: 
+        0 0 30px rgba(88, 101, 242, 1),
+        0 0 60px rgba(88, 101, 242, 0.5),
+        inset 0 0 30px rgba(88, 101, 242, 0.3);
+    transform: scale(1.05);
 }
 
 /* Main Container */
@@ -207,12 +209,37 @@ body {
 }
 
 .custom-icon {
-    width: 24px;
-    height: 24px;
+    width: 40px;
+    height: 40px;
     object-fit: contain;
 }
 
+/* TikTok styling */
+.tiktok-card {
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.1), rgba(0, 0, 0, 0.3)) !important;
+    border-color: rgba(37, 244, 238, 0.6) !important;
+}
+
+.tiktok-card:hover {
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.2), rgba(0, 0, 0, 0.4)) !important;
+    border-color: rgba(37, 244, 238, 1) !important;
+}
+
+.tiktok-icon {
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.3), rgba(37, 244, 238, 0.1)) !important;
+}
+
 /* Instagram gradient */
+.insta-card {
+    background: linear-gradient(135deg, rgba(225, 48, 108, 0.1), rgba(0, 0, 0, 0.3)) !important;
+    border-color: rgba(225, 48, 108, 0.6) !important;
+}
+
+.insta-card:hover {
+    background: linear-gradient(135deg, rgba(225, 48, 108, 0.2), rgba(0, 0, 0, 0.4)) !important;
+    border-color: rgba(225, 48, 108, 1) !important;
+}
+
 .insta-card .card-icon {
     background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
     color: white;
