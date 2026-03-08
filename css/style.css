@@ -214,9 +214,38 @@ body {
     object-fit: contain;
 }
 
+/* Sparkle animation */
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+}
+
+@keyframes twinkle {
+    0%, 100% { 
+        box-shadow: 
+            0 0 5px 1px rgba(37, 244, 238, 0.4),
+            0 0 10px 2px rgba(254, 44, 85, 0.2),
+            inset 0 0 5px rgba(37, 244, 238, 0.2);
+    }
+    50% { 
+        box-shadow: 
+            0 0 15px 3px rgba(37, 244, 238, 0.8),
+            0 0 25px 5px rgba(254, 44, 85, 0.4),
+            inset 0 0 10px rgba(37, 244, 238, 0.4);
+    }
+}
+
 .tiktok-large {
-    width: 50px !important;
-    height: 50px !important;
+    width: 28px !important;
+    height: 28px !important;
+    animation: sparkle 2s ease-in-out infinite, twinkle 2.5s ease-in-out infinite;
+    filter: drop-shadow(0 0 3px rgba(37, 244, 238, 0.6));
 }
 
 /* Discord gradient */
@@ -239,17 +268,18 @@ body {
 
 /* TikTok styling */
 .tiktok-card {
-    background: linear-gradient(135deg, rgba(37, 244, 238, 0.2), rgba(254, 44, 85, 0.15)) !important;
-    border-color: rgba(37, 244, 238, 0.7) !important;
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.25), rgba(254, 44, 85, 0.2)) !important;
+    border-color: rgba(37, 244, 238, 0.8) !important;
 }
 
 .tiktok-card:hover {
-    background: linear-gradient(135deg, rgba(37, 244, 238, 0.3), rgba(254, 44, 85, 0.25)) !important;
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.35), rgba(254, 44, 85, 0.3)) !important;
     border-color: rgba(37, 244, 238, 1) !important;
 }
 
 .tiktok-icon {
-    background: linear-gradient(135deg, rgba(37, 244, 238, 0.4), rgba(254, 44, 85, 0.2)) !important;
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.5), rgba(254, 44, 85, 0.3)) !important;
+    animation: twinkle 2.5s ease-in-out infinite;
 }
 
 .tiktok-card::before {
@@ -391,6 +421,17 @@ body {
 }
 
 /* DNX TEAMS Hidden Section */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
 .dnx-section {
     position: fixed;
     top: 0;
@@ -403,14 +444,15 @@ body {
     padding: 40px 20px;
     opacity: 0;
     visibility: hidden;
-    transform: translateY(20px);
-    transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
+    transform: translateY(40px) scale(0.98);
+    transition: opacity 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), visibility 0.6s;
 }
 
 .dnx-section.visible {
     opacity: 1;
     visibility: visible;
-    transform: translateY(0);
+    transform: translateY(0) scale(1);
+    animation: slideUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .hidden {
