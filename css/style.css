@@ -264,21 +264,57 @@ body {
 }
 
 .card-action {
-    background-color: var(--brand-color);
     color: white;
     padding: 8px 16px;
     border-radius: 8px;
     font-size: 14px;
     font-weight: 600;
-    transition: opacity var(--transition);
+    transition: all var(--transition);
 }
 
 .card:hover .card-action {
     opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Discord gradient */
+.discord-action {
+    background: linear-gradient(135deg, #5865F2 0%, #4752C4 100%);
+}
+
+/* TikTok gradient */
+.tiktok-btn {
+    background: linear-gradient(135deg, #25F4EE 0%, #FE2C55 100%) !important;
+    color: #000000 !important;
 }
 
 .tiktok-btn:hover {
-    opacity: 0.8 !important;
+    opacity: 0.85 !important;
+}
+
+/* YouTube gradient */
+.youtube-action {
+    background: linear-gradient(135deg, #FF0000 0%, #CC0000 100%);
+}
+
+/* Instagram gradient */
+.instagram-action {
+    background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+/* Kick gradient */
+.kick-action {
+    background: linear-gradient(135deg, #53FC18 0%, #3DBE0C 100%);
+    color: #000000;
+}
+
+.kick-action:hover {
+    color: #000000;
+}
+
+/* Twitch gradient */
+.twitch-action {
+    background: linear-gradient(135deg, #9146FF 0%, #6C16D6 100%);
 }
 
 /* DNX TEAMS Hidden Section */
