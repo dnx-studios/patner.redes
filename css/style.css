@@ -214,6 +214,11 @@ body {
     object-fit: contain;
 }
 
+.tiktok-large {
+    width: 50px !important;
+    height: 50px !important;
+}
+
 /* Discord gradient */
 .social-card[style*="#5865F2"],
 .collab-card[style*="#5865F2"] {
