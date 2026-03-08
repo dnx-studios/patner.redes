@@ -38,6 +38,29 @@ body {
     }
 }
 
+@keyframes sparkles {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(0.5);
+    }
+}
+
+.watermark::before,
+.watermark::after {
+    content: '';
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: rgba(88, 101, 242, 0.8);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: sparkles 1.5s ease-out infinite;
+}
+
 .watermark {
     position: fixed;
     bottom: 20px;
@@ -56,6 +79,24 @@ body {
     background: linear-gradient(135deg, rgba(88, 101, 242, 0.15), rgba(88, 101, 242, 0.05));
     animation: shimmer 2.5s ease-in-out infinite;
     backdrop-filter: blur(5px);
+    position: relative;
+    overflow: visible;
+}
+
+.watermark::before {
+    --tx: 15px;
+    --ty: -15px;
+    top: -8px;
+    left: 20px;
+    animation-delay: 0s;
+}
+
+.watermark::after {
+    --tx: -15px;
+    --ty: 15px;
+    top: 50%;
+    right: -8px;
+    animation-delay: 0.5s;
 }
 
 .watermark:hover {
@@ -104,6 +145,19 @@ body {
     height: 100%;
     object-fit: cover;
     opacity: 0.8;
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.3), rgba(254, 44, 85, 0.2), rgba(88, 101, 242, 0.3));
+    position: relative;
+}
+
+.banner-img::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(37, 244, 238, 0.2), transparent 50%, rgba(88, 101, 242, 0.15));
+    pointer-events: none;
 }
 
 .profile-container {
@@ -113,6 +167,21 @@ body {
     z-index: 10;
 }
 
+@keyframes ringGlow {
+    0%, 100% {
+        box-shadow: 
+            0 0 0 2px var(--bg-color),
+            0 0 0 4px rgba(88, 101, 242, 0.5),
+            0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+    50% {
+        box-shadow: 
+            0 0 0 2px var(--bg-color),
+            0 0 0 4px rgba(88, 101, 242, 0.9),
+            0 4px 15px rgba(88, 101, 242, 0.2);
+    }
+}
+
 .profile-img {
     width: 120px;
     height: 120px;
@@ -120,7 +189,11 @@ body {
     border: 4px solid var(--bg-color);
     object-fit: cover;
     margin-bottom: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 
+        0 0 0 2px var(--bg-color),
+        0 0 0 4px rgba(88, 101, 242, 0.6),
+        0 4px 15px rgba(0, 0, 0, 0.3);
+    animation: ringGlow 2s ease-in-out infinite;
 }
 
 .profile-name {
@@ -244,8 +317,6 @@ body {
 .tiktok-large {
     width: 28px !important;
     height: 28px !important;
-    animation: sparkle 2s ease-in-out infinite, twinkle 2.5s ease-in-out infinite;
-    filter: drop-shadow(0 0 3px rgba(37, 244, 238, 0.6));
 }
 
 /* Discord gradient */
@@ -279,7 +350,6 @@ body {
 
 .tiktok-icon {
     background: linear-gradient(135deg, rgba(37, 244, 238, 0.5), rgba(254, 44, 85, 0.3)) !important;
-    animation: twinkle 2.5s ease-in-out infinite;
 }
 
 .tiktok-card::before {
